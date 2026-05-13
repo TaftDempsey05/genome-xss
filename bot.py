@@ -12,11 +12,12 @@ def visit_site():
             "value": "admin"
         })
 
-        driver.get("http://127.0.0.1:5001/comments")
+        driver.get("http://127.0.0.1:5001/")
 
-        print("[BOT] visited comments page")
+        print("[BOT] Admin visited portal")
+        
 
-        time.sleep(5)
+        time.sleep(10)
     finally:
         driver.quit()
 
